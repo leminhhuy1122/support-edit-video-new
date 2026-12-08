@@ -1,4 +1,4 @@
-# Support Edit Video (v0.3.0)
+# Support Edit Video (v0.3.1)
 
 Ứng dụng **AI biên tập video tự động trên Windows** — cắt khoảng lặng chết mượt mà, tự tạo phụ đề hộp màu khớp giọng nói tiếng Việt, chèn hoạt ảnh theo nội dung + hiệu ứng âm thanh, nhạc nền tự giảm âm lượng, tạo ảnh bìa nhân vật nổi bật, **chat chỉnh sửa trực tiếp với AI** và **sản xuất video hàng loạt**.
 
@@ -10,14 +10,14 @@
 
 | Phiên bản | Link tải trực tiếp | Ghi chú |
 | :--- | :--- | :--- |
-| **Mới nhất (v0.3.0)** | [**⬇️ Tải Support-Edit-Video-0.3.0-setup-x64.exe**](https://github.com/leminhhuy1122/support-edit-video-new/releases/download/v0.3.0/Support-Edit-Video-0.3.0-setup-x64.exe) | Cài đè bản cũ vẫn **giữ nguyên 100%** License Key & API Key |
+| **Mới nhất (v0.3.1)** | [**⬇️ Tải Support-Edit-Video-0.3.1-setup-x64.exe**](https://github.com/leminhhuy1122/support-edit-video-new/releases/download/v0.3.1/Support-Edit-Video-0.3.1-setup-x64.exe) | Cài đè bản cũ vẫn **giữ nguyên 100%** License Key & API Key |
 | **Tất cả phiên bản** | [**📦 Xem trang Releases**](https://github.com/leminhhuy1122/support-edit-video-new/releases/latest) | Luôn hiển thị bản phát hành mới nhất |
 
 ---
 
 ## Hướng dẫn cài đặt & sử dụng nhanh (3 bước)
 
-1. Bấm tải file **`Support-Edit-Video-0.3.0-setup-x64.exe`** ở bảng trên.
+1. Bấm tải file **`Support-Edit-Video-0.3.1-setup-x64.exe`** ở bảng trên.
 2. Nhấn đúp chạy file cài đặt *(nếu đang mở phiên bản cũ, vui lòng tắt ứng dụng cũ trước khi cài đè)*.
 3. Mở **Support Edit Video**:
    - Nhập **License Key** để kích hoạt bản quyền.

@@ -1,4 +1,4 @@
-# Support Edit Video V2 (v2.1.0) — Windows & macOS Studio
+# Support Edit Video V2 (v2.1.1) — Windows & macOS Studio
 
 **Support Edit Video V2** là ứng dụng **AI Studio biên tập & sản xuất video tự động trên Windows và macOS**, chạy trên kiến trúc **OpenMontage** — hỗ trợ dựng Talking-Head chuyên nghiệp, **cắt Clip dọc 9:16 từ Link YouTube dài**, **tạo video quảng cáo Web App bằng HyperFrames + lồng tiếng Việt**, **chat chỉnh sửa trực tiếp với AI**, **AI Visual & Audio QA** và **sản xuất video hàng loạt**.
 
@@ -8,11 +8,11 @@
 
 > **Bản All-in-One:** Đã tích hợp sẵn mọi động cơ cốt lõi (FFmpeg có `libass`, Whisper tiếng Việt cục bộ, nhận diện khuôn mặt ONNX UltraFace, 6 Skill OpenMontage + Kho 13 Pipeline & 5 Style Playbooks). Tải đúng **1 file cài đặt** tương ứng hệ điều hành, cài xong dùng ngay — **không cần tải thêm mô hình hay thuê VPS**.
 
-| Hệ điều hành | Link tải trực tiếp (v2.1.0) | Dành cho máy |
+| Hệ điều hành | Link tải trực tiếp (v2.1.1) | Dành cho máy |
 | :--- | :--- | :--- |
-| **Windows (64-bit)** | [**⬇️ Support-Edit-Video-2.1.0-setup-x64.exe**](https://github.com/leminhhuy1122/support-edit-video-new/releases/download/v2.1.0/Support-Edit-Video-2.1.0-setup-x64.exe) | Windows 10 / 11 (x64) |
-| **macOS Apple Silicon** | [**⬇️ Support-Edit-Video-2.1.0-mac-arm64.dmg**](https://github.com/leminhhuy1122/support-edit-video-new/releases/download/v2.1.0/Support-Edit-Video-2.1.0-mac-arm64.dmg) | Mac chip **M1 / M2 / M3 / M4** *(có tăng tốc Metal GPU)* |
-| **macOS Intel** | [**⬇️ Support-Edit-Video-2.1.0-mac-x64.dmg**](https://github.com/leminhhuy1122/support-edit-video-new/releases/download/v2.1.0/Support-Edit-Video-2.1.0-mac-x64.dmg) | Mac chip **Intel** |
+| **Windows (64-bit)** | [**⬇️ Support-Edit-Video-2.1.1-setup-x64.exe**](https://github.com/leminhhuy1122/support-edit-video-new/releases/download/v2.1.1/Support-Edit-Video-2.1.1-setup-x64.exe) | Windows 10 / 11 (x64) |
+| **macOS Apple Silicon** | [**⬇️ Support-Edit-Video-2.1.1-mac-arm64.dmg**](https://github.com/leminhhuy1122/support-edit-video-new/releases/download/v2.1.1/Support-Edit-Video-2.1.1-mac-arm64.dmg) | Mac chip **M1 / M2 / M3 / M4** *(có tăng tốc Metal GPU)* |
+| **macOS Intel** | [**⬇️ Support-Edit-Video-2.1.1-mac-x64.dmg**](https://github.com/leminhhuy1122/support-edit-video-new/releases/download/v2.1.1/Support-Edit-Video-2.1.1-mac-x64.dmg) | Mac chip **Intel** |
 | **Tất cả phiên bản** | [**📦 Xem trang Releases**](https://github.com/leminhhuy1122/support-edit-video-new/releases/latest) | Luôn cập nhật đồng thời cả Windows & macOS |
 
 > **🔑 Lấy License Key & Hỗ trợ:** Nếu bạn muốn lấy Key kích hoạt sử dụng ứng dụng, vui lòng liên hệ qua Zalo tại đây: [**💬 Zalo: 0987653801**](https://zalo.me/0987653801)
@@ -22,7 +22,7 @@
 ## 🚀 Hướng dẫn cài đặt nhanh
 
 ### Trên Windows
-1. Tải file **`Support-Edit-Video-2.1.0-setup-x64.exe`** ở bảng trên.
+1. Tải file **`Support-Edit-Video-2.1.1-setup-x64.exe`** ở bảng trên.
 2. Nhấn đúp cài đặt *(nếu đang mở bản cũ, tắt app trước khi cài đè — **giữ nguyên 100%** License Key & API Key)*.
 3. Mở app → nhập **License Key** → dán **API Key** trong Cài đặt và bắt đầu dựng video.
 
@@ -63,7 +63,7 @@ Kèm **13 Pipeline Definitions**, **5 Style Playbooks**, trình duyệt **Kho Sk
 1. **Biên tập `1 Video` (4 bước + Chat AI Bước 4):** Nhắn thẳng tiếng Việt (*hạ phụ đề, đổi cỡ chữ, cắt đoạn nói nhầm, đổi nhạc nền...*) → AI sửa thật và tự dựng lại bản xem trước ngay lập tức, có nút **Hoàn tác** 1 chạm.
 2. **Sản xuất `Hàng loạt (Batch)`:** Chọn nhiều video, chạy tuần tự tự dọn RAM/tệp tạm sau từng video, hỗ trợ chạy lại file lỗi.
 3. **`YouTube → Clip 9:16`:** Dán link YouTube dài → AI lọc đoạn đắt giá nhất, chỉ tải đúng phân đoạn cần cắt và dựng thành clip dọc `9:16`.
-4. **`Quảng Cáo HyperFrames`:** Dựng video giới thiệu sản phẩm/Web App kèm lồng tiếng Việt tự động *(giọng Hải Đăng)*.
+4. **`Quảng Cáo Trang Web / Sản Phẩm`:** Tự chụp giao diện thật (Desktop & Mobile) từ URL trang web, tạo 3 hướng Hook A/B/C, dựng chuyển động `1080×1920`, chọn 6 bản nhạc nền BGM + SFX chuẩn `-14 LUFS`, xuất kèm phụ đề `.srt` (chạy độc lập 100% trên cả Windows & macOS).
 
 ### 4. AI Visual & Audio QA + Bảo mật cục bộ
 - **AI Visual & Audio QA:** Tự rà soát 4 khung hình đầu/giữa/cuối để phát hiện lỗi hiển thị và đo chuẩn âm lượng `-14 LUFS` trước khi xuất bản.
